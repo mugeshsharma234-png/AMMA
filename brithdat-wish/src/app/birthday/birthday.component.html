@@ -1,0 +1,33 @@
+<div class="container">
+
+  <!-- Hidden Music Player -->
+  <iframe #bgMusic width="0" height="0" src="https://www.youtube.com/embed/aYwO2IfqXxE?enablejsapi=1&autoplay=0" frameborder="0" allow="autoplay"></iframe>
+
+  <!-- Floating Balloons Animation -->
+  <div class="balloons-overlay">
+    <div class="balloon balloon1"></div>
+    <div class="balloon balloon2"></div>
+    <div class="balloon balloon3"></div>
+    <div class="balloon balloon4"></div>
+    <div class="balloon balloon5"></div>
+  </div>  <h1>🎂 Happy Birthday Amma ❤️</h1>
+  <h2>💖 My Dear Nippon 💖</h2>
+
+  <div class="typewriter-box">
+    <p style="white-space: pre-line;">{{ displayText }}</p>
+  </div>
+
+  <button *ngIf="!surprise" (click)="showSurprise()">Click for Surprise 🎁</button>
+
+  <div *ngIf="surprise" class="surprise-container">
+    <div class="polaroid">
+      <img src="amma.jpg" alt="Amma" class="amma-img">
+      <div class="caption">
+        To the most beautiful soul, my Nippon ✨<br>
+        Thank you for your endless love and sacrifices.<br>
+        You are, and always will be, my greatest hero. 💖
+      </div>
+    </div>
+  </div>
+
+</div>
